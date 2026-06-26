@@ -1,0 +1,4 @@
+Utilizator           Email              Parola
+Administrator      admin@lims.ro         admin
+Sef Laborator      sef@lims.ro           sef123
+Operator           operator@lims.ro     operator123
